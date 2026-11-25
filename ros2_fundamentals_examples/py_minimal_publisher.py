@@ -72,7 +72,7 @@ def main(args=None):
     minimal_py_publisher.destroy_node()
 
     # Shutdown ROS 2 communication
-    rclpy.Shutdown()
+    rclpy.shutdown()
 
 if __name__ == '__main__':
     # Execute the main function if the script is run directly
